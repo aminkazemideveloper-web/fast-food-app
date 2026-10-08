@@ -1,6 +1,7 @@
 .contain {
   display: grid;
   gap: 2rem;
+  overflow: hidden;
 
   .header {
     display: grid;
