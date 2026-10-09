@@ -1,16 +1,34 @@
 .about {
   position: relative;
   overflow: hidden;
-
+  isolation: isolate;
   margin-block: 3rem;
   padding-block: 3rem;
 
   background: #f4ead8;
 
   color: var(--color-background);
+  min-block-size: 350px;
 
+  .paralex {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: url("../../../../../assets/images/gif-pizza-hero.jpg");
+
+    height: 100%;
+
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0.22;
+    pointer-events: none;
+  }
   .wrapper {
-    z-index: 1;
+    min-block-size: 350px;
+    block-size: 100%;
+
     .top {
       display: flex;
       align-items: center;
@@ -218,7 +236,11 @@
   .about {
     margin-block: 2rem;
     padding-block: 2rem;
+    .paralex {
+      background-attachment: scroll;
+    }
     .wrapper {
+      min-block-size: auto;
       .content {
         grid-template-columns: 1fr;
         gap: 1.5rem;

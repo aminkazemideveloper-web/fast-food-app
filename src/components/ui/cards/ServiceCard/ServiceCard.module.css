@@ -5,7 +5,7 @@
   border-radius: 1rem;
   background-color: color-mix(in srgb, var(--color-zinc-800) 25%, transparent);
 
-  padding: 1rem;
+  padding: 0.2rem;
   block-size: clamp(6rem, 10vw, 10rem);
   aspect-ratio: 1/1;
 
@@ -26,13 +26,17 @@
   }
 
   .img-box {
-    inline-size: 85%;
+    inline-size: 60%;
+    aspect-ratio: 1/1;
+    /* block-size: 60%; */
+
     display: flex;
     align-items: center;
     justify-content: center;
     transition: all 0.3s ease-in-out;
     img {
       inline-size: 100%;
+      block-size: 100%;
       object-fit: contain;
     }
   }
