@@ -5,7 +5,7 @@ import Banner from "./components/Banner/Banner";
 import Services from "./components/Services/Services";
 import Menus from "./components/Menus/Menus";
 import VisualFood from "./components/VisualFood/VisualFood";
-import BlogSection from "./components/BlogSection/BlogSection";
+
 import AboutSection from "./components/AboutSection/AboutSection";
 
 function Home() {
@@ -17,7 +17,6 @@ function Home() {
       <VisualFood />
       <AboutSection />
       <VisualFood />
-      <BlogSection />
       <Services />
     </div>
   );
